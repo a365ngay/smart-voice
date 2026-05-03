@@ -1,0 +1,1 @@
+"""Voice biometric model adapters."""
